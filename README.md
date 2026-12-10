@@ -2,6 +2,11 @@
 
 A discovery tool for the skills you already have. Give it your LinkedIn text/URL, CV, badges and references, paste a job description, and it maps what the role asks for onto what you have shown, including adjacent skills that carry over from a different setting.
 
+> **AI in this project**
+> - **In the product:** skill and requirement extraction is rule-based today, so every level can be traced to its evidence. Each assessment task carries a brief for a language model to generate more variants in the same shape; that generator, and any scoring, are not built yet.
+> - **How it was built:** with AI coding agents (Claude Code), one reviewed change at a time.
+
+
 Runs as one Cloudflare Worker with a D1 database (free tier), served at `https://covlescu.com/my_new_place`.
 
 ## What it does
